@@ -74,3 +74,4 @@ PRODUCT_PACKAGES += \
 # Vendor service manager
 PRODUCT_PACKAGES += \
     vndservicemanager
+$(call inherit-product, vendor/lindroid/lindroid.mk)
